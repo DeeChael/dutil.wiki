@@ -1,0 +1,45 @@
+This utils are about google's Gson
+# JOBuilder
+Builder to create json object easily
+```java
+JOBuilder builder = JOBuilder.of();
+builder.string("name", "DeeChael") // add string
+    .object("detail") // add object with builder
+        .number("age", 17) // add number to sub object "detail"
+        .height("height", 184) // add number to sub object "detail"
+        .done() // back to parent object
+    .array("language") // add array with builder
+        .array() // add array element
+            .string("java") // add string element
+            .string("kotlin") // add string element
+            .done() // back to parent
+        .string("python") // add string element
+        .done() // back to parent
+    .string("fullname", "Deerio Chaelingo"); // add string
+JsonObject object = builder.build(); // build the json object
+System.out.println(object); // Print out result
+```
+Result:
+```json
+{
+    "name": "DeeChael",
+    "detail": {
+        "age": 17,
+        "hieght": 184
+    },
+    "language": [
+        ["java", "kotlin"],
+        "python"
+    ],
+    "fullname": "Deerio Chaelingo"
+}
+```
+
+# JABuilder
+WIP
+
+# JOReader
+WIP
+
+# JAReader
+WIP
