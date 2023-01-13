@@ -6,7 +6,7 @@ JOBuilder builder = JOBuilder.of();
 builder.string("name", "DeeChael") // add string
     .object("detail") // add object with builder
         .number("age", 17) // add number to sub object "detail"
-        .height("height", 184) // add number to sub object "detail"
+        .number("height", 184) // add number to sub object "detail"
         .done() // back to parent object
     .array("language") // add array with builder
         .array() // add array element
