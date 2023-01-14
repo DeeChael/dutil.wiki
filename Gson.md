@@ -37,16 +37,26 @@ Result:
 It supports these types: string, number, boolean, char, json object, json array, json null\
 Except json null, all types have three methods, json object and array an extra one:
 ```java
-builder.[element type](path, element)
-builder.[element type](path, element, defaultValue if element is null)
-builder.[element type](path, element, predicate, defaultValue if invoking predicate returns false)
+builder.[element type](path, element);
+builder.[element type](path, element, defaultValue if element is null);
+builder.[element type](path, element, predicate, defaultValue if invoking predicate returns false);
 ```
 
 # JABuilder
 WIP
 
 # JOReader
-WIP
+Creating a JOReader from JsonObject
+```java
+JOReader reader = new JOReader(someJsonObject);
+```
+It supports these types: string, number, boolean, char, json object, json array
+```java
+reader.[element type](path); // Will throw exception if path not exists
+reader.[element type](path, predicate); // Will throw exception if path not exists or invoking predicate returns false
+reader.[element type](path, defualtValue if path not exists); // Won't throw exception if path not exists
+reader.[element type](path, predicate, defualtValue if path not exists or invoking predicate returns false); // Won't throw exception if path not exists or invoking predicate returns false
+```
 
 # JAReader
 WIP
