@@ -34,6 +34,13 @@ Result:
     "fullname": "Deerio Chaelingo"
 }
 ```
+It supports these types: string, number, boolean, char, json object, json array, json null\
+Except json null, all types have three methods, json object and array an extra one:
+```java
+builder.[element type](path, element)
+builder.[element type](path, element, defaultValue if element is null)
+builder.[element type](path, element, predicate, defaultValue if invoking predicate returns false)
+```
 
 # JABuilder
 WIP
