@@ -57,6 +57,10 @@ reader.[element type](path, predicate); // Will throw exception if path not exis
 reader.[element type](path, defualtValue if path not exists); // Won't throw exception if path not exists
 reader.[element type](path, predicate, defualtValue if path not exists or invoking predicate returns false); // Won't throw exception if path not exists or invoking predicate returns false
 ```
+Get original JsonObject:
+```java
+JsonObject jsonObject = reader.original();
+```
 
 # JAReader
 WIP
